@@ -1,5 +1,11 @@
 # ファインチューニング前後の比較
 
+## 使用したモデル
+- gpt-3.5-turbo
+
+## 学習させた内容
+- [学習データセット](https://github.com/Yuto-Mori-0323/chatgpt_app/blob/main/lib/data/tuning002.jsonl)
+
 ## チューニング前
 
 ### 質問
