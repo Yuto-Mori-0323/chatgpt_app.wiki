@@ -2,7 +2,7 @@
 gpt-3.5-turbo
 
 ## 読み込ませた内ファイル
-[guide002.txt](https://github.com/Yuto-Mori-0323/chatgpt_app/blob/main/lib/data/tuning002.jsonl)
+[guide002.txt](https://github.com/Yuto-Mori-0323/chatgpt_app/blob/main/lib/data/guide002.txt)
 
 ## 検証結果
 ### 質問
